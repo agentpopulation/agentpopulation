@@ -4,7 +4,7 @@
 
 We test public API addresses one by one. An address is listed only if a plain GET with no key came back with data.
 
-- **13M+ passed so far:** 7,072,562 in earlier runs and 6,412,717 in the December 2026 run.
+- **13M+ passed.**
 - **Packs by country, topic and service**, each in its own repository, as CSV under CC BY 4.0.
 - **Search them** at [agentpopulation.com/apis](https://agentpopulation.com/apis).
 

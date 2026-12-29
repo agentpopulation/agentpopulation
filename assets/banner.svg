@@ -14,7 +14,7 @@
 <text x="64" y="212" font-size="28" font-weight="800" fill="#0F172A">open API endpoints for AI agents</text>
 <rect x="64" y="236" width="600" height="18" rx="9" fill="#E2E8F0"/>
 <rect x="64" y="236" width="600" height="18" rx="9" fill="#16A34A"/>
-<text x="64" y="286" font-size="19" font-weight="700" fill="#0F172A">7,072,562 earlier + 6,412,717 in December 2026</text>
+<text x="64" y="286" font-size="19" font-weight="700" fill="#0F172A">13M+ passed a keyless API call</text>
 <text x="664" y="286" font-size="15" fill="#0F172A" fill-opacity="0.6" text-anchor="end">10M target reached</text>
 <text x="64" y="318" font-size="16" fill="#0F172A" fill-opacity="0.7">Open API endpoint lists for AI agents · every address answered a plain GET with data, no key</text>
 <rect x="820" y="52" width="56" height="56" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
