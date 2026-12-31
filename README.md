@@ -12,7 +12,7 @@ We test public API addresses one by one. An address is listed only if a plain GE
 
 | | |
 |---|---|
-| ⭐ **[10M+ open API endpoints for AI agents](https://github.com/agentpopulation/10m-open-apis-for-ai-agents)** | The main collection. Every pack is listed there. |
+| ⭐ **[13M+ open API endpoints for AI agents](https://github.com/agentpopulation/10m-open-apis-for-ai-agents)** | The main collection. Every pack is listed there. |
 | 🤖 [Agent-ready API endpoints](https://github.com/agentpopulation/2.2m-agent-ready-apis) | 2.2M endpoints that need no key and answer with JSON. |
 | 🏛️ [Government open data](https://github.com/agentpopulation/1.2m-government-open-data-apis) | 1.2M endpoints from city, regional and national portals. |
 | 🌦️ [Weather](https://github.com/agentpopulation/170k-weather-apis-for-agents) · 🚆 [Transit](https://github.com/agentpopulation/240k-transit-apis-for-agents) · 🌊 [Water](https://github.com/agentpopulation/260k-water-apis-for-agents) · 🗺️ [Maps and GIS](https://github.com/agentpopulation/350k-maps-gis-apis-for-agents) | Topic packs. |
